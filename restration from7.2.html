@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SQA Course Registration</title>
+
+
+<style>
+
+body{
+
+    font-family: Arial, sans-serif;
+    background-color:#2a5685;
+
+}
+
+
+.container{
+
+    width:450px;
+    margin:50px auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+
+}
+
+
+h1{
+
+    text-align:center;
+    color:darkblue;
+
+}
+
+
+label{
+
+    font-weight:bold;
+
+}
+
+
+input, select, textarea{
+
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px 0;
+
+}
+
+
+
+.gender input{
+
+    width:auto;
+
+}
+
+
+button{
+
+    width:100%;
+    padding:12px;
+    background-color:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+
+}
+
+
+
+button:hover{
+
+    background-color:darkgreen;
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>SQA Course Registration</h1>
+
+
+<form>
+
+
+<label>Full Name:</label>
+
+<input type="text" 
+placeholder="Enter your name"
+required>
+
+
+
+<label>Email:</label>
+
+<input type="email"
+placeholder="Enter your email"
+required>
+
+
+
+<label>Phone Number:</label>
+
+<input type="text"
+placeholder="01XXXXXXXXX"
+pattern="[0-9]{11}"
+required>
+
+
+
+<label>Educational Background:</label>
+
+<input type="text"
+placeholder="Example: CSE Student">
+
+
+
+<label>Select Course:</label>
+
+<select>
+
+<option>Software Quality Assurance (SQA)</option>
+<option>Manual Testing</option>
+<option>Automation Testing</option>
+
+</select>
+
+
+
+<label>Experience Level:</label>
+
+<br>
+
+<div class="gender">
+
+<input type="radio" name="experience">
+Beginner
+
+<input type="radio" name="experience">
+Intermediate
+
+<input type="radio" name="experience">
+Advanced
+
+</div>
+
+
+<br>
+
+
+<label>Preferred Class Time:</label>
+
+<select>
+
+<option>Morning</option>
+<option>Afternoon</option>
+<option>Evening</option>
+
+</select>
+
+
+
+<label>Why do you want to learn SQA?</label>
+
+<textarea rows="4"></textarea>
+
+
+
+<input type="hidden" value="SQA-2026">
+
+
+
+<button type="submit">
+
+Register Now
+
+</button>
+
+
+</form>
+
+
+</div>
+
+
+</body>
+
+</html> 
